@@ -1,0 +1,137 @@
+
+/* General Page Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #141414;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Homepage Header */
+main {
+    background-color: #202020;
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 4px solid #e50914;
+}
+
+h1 {
+    font-size: 42px;
+    color: #e50914;
+    margin-bottom: 10px;
+}
+
+main p {
+    font-size: 18px;
+    color: #cccccc;
+}
+
+/* Movie Sections */
+article {
+    background-color: #242424;
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Movie Images */
+article img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    float: left;
+    margin-right: 25px;
+    border-radius: 8px;
+}
+
+/* Movie Titles */
+article h3 {
+    font-size: 26px;
+    color: #e50914;
+    margin-bottom: 12px;
+}
+
+/* Movie Descriptions */
+article p {
+    font-size: 16px;
+    color: #dddddd;
+    margin-bottom: 20px;
+}
+
+/* Learn More Links */
+article a {
+    display: inline-block;
+    background-color: #e50914;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+article a:hover {
+    background-color: #b20710;
+}
+
+/* Mobile-Friendly Styling */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    article {
+        margin: 20px 15px;
+        text-align: center;
+    }
+
+    article img {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin: 0 0 20px;
+    }
+}
+
+
+/* Navigation Styling */
+nav {
+    background-color: #202020;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #e50914;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    background-color: #e50914;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #b20710;
+}
+
+/* Mobile Navigation */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px auto;
+        max-width: 200px;
+    }
+}
